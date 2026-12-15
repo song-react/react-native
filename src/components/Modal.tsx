@@ -18,7 +18,7 @@ import Animated, {
 } from 'react-native-reanimated';
 import { FullWindowOverlay } from 'react-native-screens';
 import { scheduleOnRN } from 'react-native-worklets';
-import { type ModalProps as _ModalProps } from 'react-native/index.js';
+import { type ModalProps as _ModalProps } from '../native';
 
 import { useScreen } from '../hooks/use-screen';
 import { Pressable } from './Pressable';
@@ -35,9 +35,9 @@ export type ModalProps = Pick<
   | 'backdropColor'
   | 'pointerEvents'
   | 'style'
-  | 'onRequestClose'
   | 'onDismiss'
 > & {
+  onRequestClose?: () => void;
   containerStyle?: ComponentProps<typeof AnimatedView>['style'];
 };
 

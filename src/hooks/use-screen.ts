@@ -1,4 +1,4 @@
-import { useWindowDimensions } from 'react-native/index.js';
+import { useWindowDimensions } from '../native';
 
 let _baseWidth = 375;
 

@@ -1,4 +1,4 @@
-const Native = require('react-native/index.js');
+const Native = require('./native');
 
 const nativeDescriptors = Object.getOwnPropertyDescriptors(Native);
 for (const name of ['Image', 'Modal', 'Pressable', 'Text', 'TextInput', 'View'])

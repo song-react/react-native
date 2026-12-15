@@ -5,7 +5,7 @@ import {
   TextStyle,
   Text as _Text,
   type TextProps as _TextProps,
-} from 'react-native/index.js';
+} from '../native';
 
 import { useColors } from '../hooks/use-colors';
 import { useScreen } from '../hooks/use-screen';

@@ -1,11 +1,11 @@
 import { ComponentRef, ForwardedRef, forwardRef } from 'react';
+import { useColors } from '../hooks/use-colors';
+import { useScreen } from '../hooks/use-screen';
 import {
   TextInput as _TextInput,
   type TextInputProps as _TextInputProps,
   processColor,
-} from 'react-native/index.js';
-import { useColors } from '../hooks/use-colors';
-import { useScreen } from '../hooks/use-screen';
+} from '../native';
 import { View, ViewProps } from './View';
 
 export type TextInputProps = Omit<_TextInputProps, 'children'> & {
@@ -83,4 +83,6 @@ const _TextInputImp = function TextInputImp(
   );
 };
 
-export const TextInput = forwardRef(_TextInputImp);
+export const TextInput = Object.assign(forwardRef(_TextInputImp), {
+  State: _TextInput.State,
+});

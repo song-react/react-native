@@ -4,7 +4,7 @@ import {
   View as _View,
   type ViewProps as _ViewProps,
   type ViewStyle as _ViewStyle,
-} from 'react-native/index.js';
+} from '../native';
 
 import { useColors } from '../hooks/use-colors';
 

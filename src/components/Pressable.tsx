@@ -2,7 +2,7 @@ import { forwardRef, type ComponentRef, type ForwardedRef } from 'react';
 import {
   Pressable as _Pressable,
   type PressableProps as _PressableProps,
-} from 'react-native/index.js';
+} from '../native';
 
 export type PressableProps = _PressableProps;
 

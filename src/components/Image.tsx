@@ -1,7 +1,7 @@
 import { Image as _Image, type ImageProps as _ImageProps } from 'expo-image';
 import React, { ComponentRef, ForwardedRef, forwardRef, useState } from 'react';
 import { SvgProps } from 'react-native-svg';
-import { Image as __Image, type ViewStyle } from 'react-native/index.js';
+import { Image as __Image, type ViewStyle } from '../native';
 
 type ImageStyle = _ImageProps['style'] &
   Pick<ViewStyle, 'aspectRatio' | 'width' | 'height'>;

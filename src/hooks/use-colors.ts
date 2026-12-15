@@ -1,4 +1,4 @@
-import { useColorScheme, type ColorValue } from 'react-native/index.js';
+import { useColorScheme, type ColorValue } from '../native';
 
 export type BaseColors = {
   /** 背景、分割线及输入框背景。 */
